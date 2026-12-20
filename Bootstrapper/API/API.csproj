@@ -23,7 +23,8 @@
   </ItemGroup>
 
   <ItemGroup>
-<ProjectReference Include="..\..\Modules\Ordering\Ordering\Ordering.csproj" />
+    <ProjectReference Include="..\..\Modules\Basket\Basket\Basket.csproj" />
+    <ProjectReference Include="..\..\Modules\Ordering\Ordering\Ordering.csproj" />
     <ProjectReference Include="..\..\Modules\Catelog\Catalog\Catalog.csproj" />
   </ItemGroup>
 

@@ -985,6 +985,19 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
+      "Basket/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "dependencies": {
+          "Shared": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Basket.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Basket.dll": {}
+        }
+      },
       "Catalog/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v11.0",
@@ -2360,6 +2373,11 @@
         "useSharedDesignerContext.txt"
       ]
     },
+    "Basket/1.0.0": {
+      "type": "project",
+      "path": "../../Modules/Basket/Basket/Basket.csproj",
+      "msbuildProject": "../../Modules/Basket/Basket/Basket.csproj"
+    },
     "Catalog/1.0.0": {
       "type": "project",
       "path": "../../Modules/Catelog/Catalog/Catalog.csproj",
@@ -2378,6 +2396,7 @@
   },
   "projectFileDependencyGroups": {
     "net11.0": [
+      "Basket >= 1.0.0",
       "Catalog >= 1.0.0",
       "Microsoft.EntityFrameworkCore.Design >= 11.0.0",
       "Microsoft.VisualStudio.Azure.Containers.Tools.Targets >= 1.24.2-preview.1",
@@ -2421,6 +2440,9 @@
           "framework": "net11.0",
           "targetAlias": "net11.0",
           "projectReferences": {
+            "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Basket\\Basket\\Basket.csproj": {
+              "projectPath": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Basket\\Basket\\Basket.csproj"
+            },
             "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Catalog.csproj": {
               "projectPath": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Catalog.csproj"
             },
