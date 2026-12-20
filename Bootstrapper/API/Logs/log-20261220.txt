@@ -1,0 +1,112 @@
+2026-12-20 13:34:31 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-12-20 13:34:43 [INF] [START] Handle request=GetProductsQuery - Response=GetProductsQuery { }
+2026-12-20 13:34:43 [INF] [PERFORMANCE] Handled GetProductsQuery in 0.4156448 seconds
+2026-12-20 13:34:43 [INF] [END] Handle request=GetProductsQuery - Response=GetProductResult { Products = System.Collections.Generic.List`1[Catalog.Products.Dtos.ProductDto] }
+2026-12-20 13:34:43 [INF] HTTP GET /products responded 200 in 473.4009 ms
+2026-12-20 13:53:33 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-12-20 13:54:38 [INF] [START] Handle request=GetProductsQuery - Response=GetProductsQuery { PaginationRequest = PaginationRequest { pageIndex = 0, pageSize = 10 } }
+2026-12-20 13:54:38 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2026-12-20 13:54:38 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2026-12-20 13:54:39 [INF] [PERFORMANCE] Handled GetProductsQuery in 0.4696948 seconds
+2026-12-20 13:54:39 [INF] [END] Handle request=GetProductsQuery - Response=GetProductResult { Products = Shared.Pagination.PaginationResult`1[Catalog.Products.Dtos.ProductDto] }
+2026-12-20 13:54:39 [ERR] HTTP GET /products responded 500 in 531.0487 ms
+Mapster.CompileException: Error while compiling
+source=Catalog.Products.Features.GetProducts.GetProductResult
+destination=Catalog.Products.Features.GetProducts.GetProductResponse
+type=Map
+ ---> Mapster.CompileException: Error while compiling
+source=Shared.Pagination.PaginationResult`1[Catalog.Products.Dtos.ProductDto]
+destination=System.Collections.Generic.IEnumerable`1[Catalog.Products.Dtos.ProductDto]
+type=Map
+ ---> System.InvalidOperationException: No default constructor for type 'IEnumerable`1', please use 'ConstructUsing' or 'MapWith'
+   at Mapster.Utils.DynamicTypeGenerator.CreateTypeForInterface(Type interfaceType)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.GetOrAdd(TKey key, Func`2 valueFactory)
+   at Mapster.Utils.DynamicTypeGenerator.GetTypeForInterface(Type interfaceType)
+   at Mapster.Utils.DynamicTypeGenerator.GetTypeForInterface(Type interfaceType, Boolean ignoreError)
+   at Mapster.Adapters.ClassAdapter.CreateInstantiationExpression(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.ReadOnlyInterfaceAdapter.CreateInstantiationExpression(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.BaseAdapter.CreateInstantiationExpression(Expression source, CompileArgument arg)
+   at Mapster.Adapters.ClassAdapter.CreateInlineExpression(Expression source, CompileArgument arg, Boolean IsRequiredOnly)
+   at Mapster.Adapters.BaseAdapter.CreateInlineExpressionBody(Expression source, CompileArgument arg)
+   at Mapster.Adapters.BaseAdapter.CreateExpressionBody(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.ClassAdapter.CreateExpressionBody(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.ReadOnlyInterfaceAdapter.CreateExpressionBody(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.BaseAdapter.CreateAdaptFunc(CompileArgument arg)
+   at Mapster.TypeAdapterConfig.CreateMapExpression(CompileArgument arg)
+   --- End of inner exception stack trace ---
+   at Mapster.TypeAdapterConfig.CreateMapExpression(CompileArgument arg)
+   at Mapster.TypeAdapterConfig.CreateInlineMapExpression(Type sourceType, Type destinationType, MapType mapType, CompileContext context, MemberMapping mapping)
+   at Mapster.Adapters.BaseAdapter.CreateAdaptExpressionCore(Expression source, Type destinationType, CompileArgument arg, MemberMapping mapping, Expression destination)
+   at Mapster.Adapters.BaseClassAdapter.CreateInstantiationExpression(Expression source, ClassMapping classConverter, CompileArgument arg, Expression destination, ClassModel recordRestorParamModel)
+   at Mapster.Adapters.RecordTypeAdapter.CreateInstantiationExpression(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.BaseAdapter.CreateBlockExpressionBody(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.BaseAdapter.CreateExpressionBody(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.ClassAdapter.CreateExpressionBody(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.BaseAdapter.CreateAdaptFunc(CompileArgument arg)
+   at Mapster.TypeAdapterConfig.CreateMapExpression(CompileArgument arg)
+   --- End of inner exception stack trace ---
+   at Mapster.TypeAdapterConfig.CreateMapExpression(CompileArgument arg)
+   at Mapster.TypeAdapterConfig.CreateMapExpression(TypeTuple tuple, MapType mapType)
+   at Mapster.TypeAdapterConfig.CreateDynamicMapExpression(TypeTuple tuple)
+   at Mapster.TypeAdapterConfig.<GetDynamicMapFunction>b__75_0[TDestination](TypeTuple tuple)
+   at Mapster.TypeAdapterConfig.<>c__DisplayClass64_0`1.<AddToHash>b__0(TypeTuple types)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.GetOrAdd(TKey key, Func`2 valueFactory)
+   at Mapster.TypeAdapterConfig.AddToHash[T](ConcurrentDictionary`2 hash, TypeTuple key, Func`2 func)
+   at Mapster.TypeAdapterConfig.GetDynamicMapFunction[TDestination](Type sourceType)
+   at Mapster.TypeAdapter.Adapt[TDestination](Object source, TypeAdapterConfig config)
+   at Mapster.TypeAdapter.Adapt[TDestination](Object source)
+   at Catalog.Products.Features.GetProducts.GetProductsEndpoint.<>c.<<AddRoutes>b__0_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-12-20 13:54:39 [ERR] An unhandled exception has occurred while executing the request.
+Mapster.CompileException: Error while compiling
+source=Catalog.Products.Features.GetProducts.GetProductResult
+destination=Catalog.Products.Features.GetProducts.GetProductResponse
+type=Map
+ ---> Mapster.CompileException: Error while compiling
+source=Shared.Pagination.PaginationResult`1[Catalog.Products.Dtos.ProductDto]
+destination=System.Collections.Generic.IEnumerable`1[Catalog.Products.Dtos.ProductDto]
+type=Map
+ ---> System.InvalidOperationException: No default constructor for type 'IEnumerable`1', please use 'ConstructUsing' or 'MapWith'
+   at Mapster.Utils.DynamicTypeGenerator.CreateTypeForInterface(Type interfaceType)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.GetOrAdd(TKey key, Func`2 valueFactory)
+   at Mapster.Utils.DynamicTypeGenerator.GetTypeForInterface(Type interfaceType)
+   at Mapster.Utils.DynamicTypeGenerator.GetTypeForInterface(Type interfaceType, Boolean ignoreError)
+   at Mapster.Adapters.ClassAdapter.CreateInstantiationExpression(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.ReadOnlyInterfaceAdapter.CreateInstantiationExpression(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.BaseAdapter.CreateInstantiationExpression(Expression source, CompileArgument arg)
+   at Mapster.Adapters.ClassAdapter.CreateInlineExpression(Expression source, CompileArgument arg, Boolean IsRequiredOnly)
+   at Mapster.Adapters.BaseAdapter.CreateInlineExpressionBody(Expression source, CompileArgument arg)
+   at Mapster.Adapters.BaseAdapter.CreateExpressionBody(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.ClassAdapter.CreateExpressionBody(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.ReadOnlyInterfaceAdapter.CreateExpressionBody(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.BaseAdapter.CreateAdaptFunc(CompileArgument arg)
+   at Mapster.TypeAdapterConfig.CreateMapExpression(CompileArgument arg)
+   --- End of inner exception stack trace ---
+   at Mapster.TypeAdapterConfig.CreateMapExpression(CompileArgument arg)
+   at Mapster.TypeAdapterConfig.CreateInlineMapExpression(Type sourceType, Type destinationType, MapType mapType, CompileContext context, MemberMapping mapping)
+   at Mapster.Adapters.BaseAdapter.CreateAdaptExpressionCore(Expression source, Type destinationType, CompileArgument arg, MemberMapping mapping, Expression destination)
+   at Mapster.Adapters.BaseClassAdapter.CreateInstantiationExpression(Expression source, ClassMapping classConverter, CompileArgument arg, Expression destination, ClassModel recordRestorParamModel)
+   at Mapster.Adapters.RecordTypeAdapter.CreateInstantiationExpression(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.BaseAdapter.CreateBlockExpressionBody(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.BaseAdapter.CreateExpressionBody(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.ClassAdapter.CreateExpressionBody(Expression source, Expression destination, CompileArgument arg)
+   at Mapster.Adapters.BaseAdapter.CreateAdaptFunc(CompileArgument arg)
+   at Mapster.TypeAdapterConfig.CreateMapExpression(CompileArgument arg)
+   --- End of inner exception stack trace ---
+   at Mapster.TypeAdapterConfig.CreateMapExpression(CompileArgument arg)
+   at Mapster.TypeAdapterConfig.CreateMapExpression(TypeTuple tuple, MapType mapType)
+   at Mapster.TypeAdapterConfig.CreateDynamicMapExpression(TypeTuple tuple)
+   at Mapster.TypeAdapterConfig.<GetDynamicMapFunction>b__75_0[TDestination](TypeTuple tuple)
+   at Mapster.TypeAdapterConfig.<>c__DisplayClass64_0`1.<AddToHash>b__0(TypeTuple types)
+   at System.Collections.Concurrent.ConcurrentDictionary`2.GetOrAdd(TKey key, Func`2 valueFactory)
+   at Mapster.TypeAdapterConfig.AddToHash[T](ConcurrentDictionary`2 hash, TypeTuple key, Func`2 func)
+   at Mapster.TypeAdapterConfig.GetDynamicMapFunction[TDestination](Type sourceType)
+   at Mapster.TypeAdapter.Adapt[TDestination](Object source, TypeAdapterConfig config)
+   at Mapster.TypeAdapter.Adapt[TDestination](Object source)
+   at Catalog.Products.Features.GetProducts.GetProductsEndpoint.<>c.<<AddRoutes>b__0_0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)

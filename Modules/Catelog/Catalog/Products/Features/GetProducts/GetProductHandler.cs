@@ -3,12 +3,13 @@ using Catalog.Products.Dtos;
 using Mapster;
 using Microsoft.EntityFrameworkCore;
 using Shared.CQRS;
+using Shared.Pagination;
 
 namespace Catalog.Products.Features.GetProducts;
 
-public record GetProductsQuery() : IQuery<GetProductResult>;
+public record GetProductsQuery(PaginationRequest PaginationRequest) : IQuery<GetProductResult>;
 
-public record GetProductResult(IEnumerable<ProductDto> Products);
+public record GetProductResult(PaginationResult<ProductDto> Products);
 
 internal class GetProductHandler(CatalogDbContext dbContext) : IQueryHandler<GetProductsQuery, GetProductResult>
 {
@@ -17,7 +18,24 @@ internal class GetProductHandler(CatalogDbContext dbContext) : IQueryHandler<Get
         // Get products uing dbContext
         // Return results
 
-        var products = await dbContext.Products.AsNoTracking().ToListAsync();
-        return new GetProductResult(products.Adapt<List<ProductDto>>());
+        var pageIndex = query.PaginationRequest.pageIndex;
+        var pageSize = query.PaginationRequest.pageSize;
+
+        var toalCount = await dbContext.Products.LongCountAsync(cancellationToken);
+
+        var products = await dbContext.Products
+            .Skip(pageIndex * pageSize)
+            .Take(pageSize)
+            .AsNoTracking()
+            .ToListAsync(cancellationToken);
+
+        return new GetProductResult(
+            new PaginationResult<ProductDto>(
+                pageIndex,
+                pageSize,
+                toalCount,
+                products.Adapt<IEnumerable<ProductDto>>()
+            )
+        );
     }
 }
