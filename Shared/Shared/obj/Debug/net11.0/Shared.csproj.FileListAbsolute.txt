@@ -11,3 +11,4 @@ E:\Learn\dotnet\eshop-moduler-monoliths\Shared\Shared\obj\Debug\net11.0\Shared.p
 E:\Learn\dotnet\eshop-moduler-monoliths\Shared\Shared\obj\Debug\net11.0\ref\Shared.dll
 E:\Learn\dotnet\eshop-moduler-monoliths\Shared\Shared\obj\Debug\net11.0\Shared.csproj.Up2Date
 E:\Learn\dotnet\eshop-moduler-monoliths\Shared\Shared\obj\Debug\net11.0\Shared.csproj.AssemblyReference.cache
+E:\Learn\dotnet\eshop-moduler-monoliths\Shared\Shared\obj\Debug\net11.0\Shared.sourcelink.json

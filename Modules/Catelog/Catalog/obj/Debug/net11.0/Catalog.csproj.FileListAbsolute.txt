@@ -13,3 +13,4 @@ E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.
 E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.0\refint\Catalog.dll
 E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.0\Catalog.pdb
 E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.0\ref\Catalog.dll
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.0\Catalog.sourcelink.json

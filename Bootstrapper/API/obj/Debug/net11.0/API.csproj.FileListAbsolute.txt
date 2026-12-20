@@ -161,3 +161,4 @@ E:\Learn\dotnet\eshop-moduler-monoliths\Bootstrapper\API\bin\Debug\net11.0\Seril
 E:\Learn\dotnet\eshop-moduler-monoliths\Bootstrapper\API\bin\Debug\net11.0\Serilog.Sinks.Debug.dll
 E:\Learn\dotnet\eshop-moduler-monoliths\Bootstrapper\API\bin\Debug\net11.0\Serilog.Sinks.File.dll
 E:\Learn\dotnet\eshop-moduler-monoliths\Bootstrapper\API\obj\Debug\net11.0\compressed\0l9peypcmr-{0}-9g40rouw5u-9g40rouw5u.gz
+E:\Learn\dotnet\eshop-moduler-monoliths\Bootstrapper\API\obj\Debug\net11.0\API.sourcelink.json

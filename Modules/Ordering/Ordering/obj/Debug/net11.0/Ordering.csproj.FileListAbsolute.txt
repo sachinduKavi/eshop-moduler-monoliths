@@ -28,3 +28,4 @@ E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Ordering\Ordering\obj\Debug\net1
 E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Ordering\Ordering\obj\Debug\net11.0\refint\Ordering.dll
 E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Ordering\Ordering\obj\Debug\net11.0\Ordering.pdb
 E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Ordering\Ordering\obj\Debug\net11.0\ref\Ordering.dll
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Ordering\Ordering\obj\Debug\net11.0\Ordering.sourcelink.json
