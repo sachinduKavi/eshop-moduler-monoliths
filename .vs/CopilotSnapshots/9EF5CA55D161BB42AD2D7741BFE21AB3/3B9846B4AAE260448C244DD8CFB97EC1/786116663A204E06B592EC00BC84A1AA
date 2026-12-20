@@ -1,0 +1,23 @@
+﻿var builder = WebApplication.CreateBuilder(args);
+
+builder.Services
+    .AddMediatR(cfg => cfg.RegisterServicesFromAssemblies(
+        typeof(Program).Assembly,
+        typeof(Catalog.CatalogModule).Assembly,
+        typeof(Basket.BasketModule).Assembly,
+        typeof(Ordering.OrderingModule).Assembly))
+    .AddCatalogModule(builder.Configuration)
+    .AddBasketModule(builder.Configuration)
+    .AddOrderingModule(builder.Configuration);
+
+
+var app = builder.Build();
+
+app
+    .UseBasketModule()
+    .UseOrderingModule()
+    .UseCatalogModule();
+
+app.MapGet("/", () => "Hello World!");
+
+app.Run();

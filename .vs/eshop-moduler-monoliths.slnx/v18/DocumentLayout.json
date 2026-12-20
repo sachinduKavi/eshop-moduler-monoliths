@@ -1,0 +1,893 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Sachindu Kavishka\\AppData\\Roaming\\Microsoft\\UserSecrets\\de17b6d4-a75c-44b8-bd71-e910e0c5a27e\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\shared\\shared\\shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\catalogmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\catalogmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\features\\createproduct\\createproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\features\\createproduct\\createproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\bootstrapper\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|solutionrelative:bootstrapper\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\shared\\shared\\data\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\data\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\features\\createproduct\\createproductendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\features\\createproduct\\createproductendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\bootstrapper\\api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|solutionrelative:bootstrapper\\api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\bootstrapper\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|solutionrelative:bootstrapper\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\bootstrapper\\api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|solutionrelative:bootstrapper\\api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\shared\\shared\\extensions\\carterextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\extensions\\carterextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\shared\\shared\\ddd\\aggregrate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\ddd\\aggregrate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\features\\deleteproduct\\deleteproductendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\features\\deleteproduct\\deleteproductendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\features\\getproductbycategory\\getproductbycategoryendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\features\\getproductbycategory\\getproductbycategoryendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\features\\getproductbyid\\getproductbyidendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\features\\getproductbyid\\getproductbyidendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\features\\updateproduct\\updateproductendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\features\\updateproduct\\updateproductendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\features\\getproducts\\getproductsendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\features\\getproducts\\getproductsendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\features\\getproductbyid\\getproductbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\features\\getproductbyid\\getproductbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\eventhandlers\\productpricechangeeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\eventhandlers\\productpricechangeeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\eventhandlers\\productcreatedeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\eventhandlers\\productcreatedeventhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\events\\productcreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\events\\productcreatedevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\shared\\shared\\data\\interceptors\\dispatchdomaindriveninterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\data\\interceptors\\dispatchdomaindriveninterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\features\\getproductbycategory\\getproductbycategoryquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\features\\getproductbycategory\\getproductbycategoryquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\features\\getproducts\\getproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\features\\getproducts\\getproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\features\\deleteproduct\\deleteproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\features\\deleteproduct\\deleteproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\features\\updateproduct\\updateproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\features\\updateproduct\\updateproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\data\\catalogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\data\\catalogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\shared\\shared\\cqrs\\icommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\cqrs\\icommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\shared\\shared\\cqrs\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\cqrs\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\shared\\shared\\cqrs\\iqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\cqrs\\iqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\shared\\shared\\cqrs\\iquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\cqrs\\iquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\data\\configurations\\productconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\data\\configurations\\productconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32E81F3-0E0B-753E-CC27-2D96EB4CE89B}|Models\\Ordering\\Ordering\\Ordering.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\models\\ordering\\ordering\\orderingmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32E81F3-0E0B-753E-CC27-2D96EB4CE89B}|Models\\Ordering\\Ordering\\Ordering.csproj|solutionrelative:models\\ordering\\ordering\\orderingmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24783D68-8BDE-453F-6BCC-1FC72AACD1F5}|Models\\Basket\\Basket\\Basket.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\models\\basket\\basket\\basketmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24783D68-8BDE-453F-6BCC-1FC72AACD1F5}|Models\\Basket\\Basket\\Basket.csproj|solutionrelative:models\\basket\\basket\\basketmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\bootstrapper\\api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|solutionrelative:bootstrapper\\api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\shared\\shared\\data\\interceptors\\auditableentityinterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\data\\interceptors\\auditableentityinterceptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\data\\migrations\\catalogdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\data\\migrations\\catalogdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\docker-compose.override.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.override.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\bootstrapper\\api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|solutionrelative:bootstrapper\\api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\products\\events\\productpricechangeevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\products\\events\\productpricechangeevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\modules\\catelog\\catalog\\catalog.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7678BCEC-0147-7992-2D7C-B29D75F83D94}|Modules\\Catelog\\Catalog\\Catalog.csproj|solutionrelative:modules\\catelog\\catalog\\catalog.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\bootstrapper\\api\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|solutionrelative:bootstrapper\\api\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\shared\\shared\\ddd\\iaggregreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\ddd\\iaggregreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\shared\\shared\\ddd\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\ddd\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\shared\\shared\\ddd\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\ddd\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\shared\\shared\\ddd\\ientity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\ddd\\ientity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24783D68-8BDE-453F-6BCC-1FC72AACD1F5}|Models\\Basket\\Basket\\Basket.csproj|e:\\learn\\dotnet\\eshop-moduler-monoliths\\models\\basket\\basket\\basket.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{24783D68-8BDE-453F-6BCC-1FC72AACD1F5}|Models\\Basket\\Basket\\Basket.csproj|solutionrelative:models\\basket\\basket\\basket.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\Sachindu Kavishka\\AppData\\Roaming\\Microsoft\\UserSecrets\\de17b6d4-a75c-44b8-bd71-e910e0c5a27e\\secrets.json",
+              "ToolTip": "C:\\Users\\Sachindu Kavishka\\AppData\\Roaming\\Microsoft\\UserSecrets\\de17b6d4-a75c-44b8-bd71-e910e0c5a27e\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-20T04:00:50.665Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Extensions.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\Data\\Extensions.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\Data\\Extensions.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\Data\\Extensions.cs",
+              "RelativeToolTip": "Shared\\Shared\\Data\\Extensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T11:01:38.891Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Bootstrapper\\API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Bootstrapper\\API\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Bootstrapper\\API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Bootstrapper\\API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T18:02:31.614Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Bootstrapper\\API\\Program.cs",
+              "RelativeDocumentMoniker": "Bootstrapper\\API\\Program.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Bootstrapper\\API\\Program.cs",
+              "RelativeToolTip": "Bootstrapper\\API\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAvwBgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T16:29:44.813Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Shared",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\Shared.csproj",
+              "RelativeDocumentMoniker": "Shared\\Shared\\Shared.csproj",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\Shared.csproj",
+              "RelativeToolTip": "Shared\\Shared\\Shared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-16T16:32:51.747Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Shared"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateProductHandler.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\CreateProduct\\CreateProductHandler.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Features\\CreateProduct\\CreateProductHandler.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\CreateProduct\\CreateProductHandler.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Features\\CreateProduct\\CreateProductHandler.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T06:08:46.956Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateProductEndpoint.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\CreateProduct\\CreateProductEndpoint.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Features\\CreateProduct\\CreateProductEndpoint.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\CreateProduct\\CreateProductEndpoint.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Features\\CreateProduct\\CreateProductEndpoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:58:45.32Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Bootstrapper\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "Bootstrapper\\API\\appsettings.json",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Bootstrapper\\API\\appsettings.json",
+              "RelativeToolTip": "Bootstrapper\\API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-17T08:53:58.286Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Aggregrate.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\DDD\\Aggregrate.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\DDD\\Aggregrate.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\DDD\\Aggregrate.cs",
+              "RelativeToolTip": "Shared\\Shared\\DDD\\Aggregrate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T03:56:41.475Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Dtos\\ProductDto.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Dtos\\ProductDto.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Dtos\\ProductDto.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Dtos\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T07:20:06.16Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Models\\Product.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Models\\Product.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Models\\Product.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA0wBcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T04:07:51.759Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CatalogModule.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\CatalogModule.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\CatalogModule.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\CatalogModule.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\CatalogModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T16:30:50.658Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DeleteProductEndpoint.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\DeleteProduct\\DeleteProductEndpoint.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Features\\DeleteProduct\\DeleteProductEndpoint.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\DeleteProduct\\DeleteProductEndpoint.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Features\\DeleteProduct\\DeleteProductEndpoint.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA0wA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:18:00.788Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CarterExtensions.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\Extensions\\CarterExtensions.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\Extensions\\CarterExtensions.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\Extensions\\CarterExtensions.cs",
+              "RelativeToolTip": "Shared\\Shared\\Extensions\\CarterExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:26:24.996Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Bootstrapper\\API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Bootstrapper\\API\\appsettings.Development.json",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Bootstrapper\\API\\appsettings.Development.json",
+              "RelativeToolTip": "Bootstrapper\\API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T18:02:56.557Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetProductByCategoryEndpoint.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\GetProductByCategory\\GetProductByCategoryEndpoint.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Features\\GetProductByCategory\\GetProductByCategoryEndpoint.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\GetProductByCategory\\GetProductByCategoryEndpoint.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Features\\GetProductByCategory\\GetProductByCategoryEndpoint.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:13:14.535Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetProductByIdEndpoint.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\GetProductById\\GetProductByIdEndpoint.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Features\\GetProductById\\GetProductByIdEndpoint.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\GetProductById\\GetProductByIdEndpoint.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Features\\GetProductById\\GetProductByIdEndpoint.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:06:43.681Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateProductEndpoint.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\UpdateProduct\\UpdateProductEndpoint.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Features\\UpdateProduct\\UpdateProductEndpoint.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\UpdateProduct\\UpdateProductEndpoint.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Features\\UpdateProduct\\UpdateProductEndpoint.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T16:53:22.548Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GetProductsEndpoint.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\GetProducts\\GetProductsEndpoint.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Features\\GetProducts\\GetProductsEndpoint.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\GetProducts\\GetProductsEndpoint.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Features\\GetProducts\\GetProductsEndpoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:02:19.937Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductPriceChangeEventHandler.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\EventHandlers\\ProductPriceChangeEventHandler.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\EventHandlers\\ProductPriceChangeEventHandler.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\EventHandlers\\ProductPriceChangeEventHandler.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\EventHandlers\\ProductPriceChangeEventHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:29:18.136Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductCreatedEventHandler.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\EventHandlers\\ProductCreatedEventHandler.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\EventHandlers\\ProductCreatedEventHandler.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\EventHandlers\\ProductCreatedEventHandler.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\EventHandlers\\ProductCreatedEventHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T15:24:49.181Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GetProductByIdHandler.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\GetProductById\\GetProductByIdHandler.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Features\\GetProductById\\GetProductByIdHandler.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\GetProductById\\GetProductByIdHandler.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Features\\GetProductById\\GetProductByIdHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAD4vxUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T08:44:31.35Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductCreatedEvent.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Events\\ProductCreatedEvent.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Events\\ProductCreatedEvent.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Events\\ProductCreatedEvent.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Events\\ProductCreatedEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T04:34:56.577Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GetProductByCategoryQuery.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\GetProductByCategory\\GetProductByCategoryQuery.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Features\\GetProductByCategory\\GetProductByCategoryQuery.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\GetProductByCategory\\GetProductByCategoryQuery.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Features\\GetProductByCategory\\GetProductByCategoryQuery.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T08:24:56.068Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GlobalUsing.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\GlobalUsing.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\GlobalUsing.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\GlobalUsing.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\GlobalUsing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T04:23:41.56Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GetProductHandler.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\GetProducts\\GetProductHandler.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Features\\GetProducts\\GetProductHandler.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\GetProducts\\GetProductHandler.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Features\\GetProducts\\GetProductHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T08:01:15.224Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DispatchDomainDrivenInterceptor.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\Data\\Interceptors\\DispatchDomainDrivenInterceptor.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\Data\\Interceptors\\DispatchDomainDrivenInterceptor.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\Data\\Interceptors\\DispatchDomainDrivenInterceptor.cs",
+              "RelativeToolTip": "Shared\\Shared\\Data\\Interceptors\\DispatchDomainDrivenInterceptor.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAgwA0AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T04:59:45.347Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DeleteProductHandler.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\DeleteProduct\\DeleteProductHandler.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Features\\DeleteProduct\\DeleteProductHandler.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\DeleteProduct\\DeleteProductHandler.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Features\\DeleteProduct\\DeleteProductHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T07:53:56.981Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UpdateProductHandler.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\UpdateProduct\\UpdateProductHandler.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Features\\UpdateProduct\\UpdateProductHandler.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Features\\UpdateProduct\\UpdateProductHandler.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Features\\UpdateProduct\\UpdateProductHandler.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvyQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T07:36:59.991Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ICommandHandler.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\CQRS\\ICommandHandler.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\CQRS\\ICommandHandler.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\CQRS\\ICommandHandler.cs",
+              "RelativeToolTip": "Shared\\Shared\\CQRS\\ICommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T06:40:16.227Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ICommand.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\CQRS\\ICommand.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\CQRS\\ICommand.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\CQRS\\ICommand.cs",
+              "RelativeToolTip": "Shared\\Shared\\CQRS\\ICommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T06:17:48.575Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CatalogDbContext.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Data\\CatalogDbContext.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Data\\CatalogDbContext.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Data\\CatalogDbContext.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Data\\CatalogDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T08:20:52.454Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IQueryHandler.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\CQRS\\IQueryHandler.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\CQRS\\IQueryHandler.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\CQRS\\IQueryHandler.cs",
+              "RelativeToolTip": "Shared\\Shared\\CQRS\\IQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T06:46:10.196Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IQuery.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\CQRS\\IQuery.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\CQRS\\IQuery.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\CQRS\\IQuery.cs",
+              "RelativeToolTip": "Shared\\Shared\\CQRS\\IQuery.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T06:25:50.137Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BasketModule.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Models\\Basket\\Basket\\BasketModule.cs",
+              "RelativeDocumentMoniker": "Models\\Basket\\Basket\\BasketModule.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Models\\Basket\\Basket\\BasketModule.cs",
+              "RelativeToolTip": "Models\\Basket\\Basket\\BasketModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T16:37:22.071Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OrderingModule.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Models\\Ordering\\Ordering\\OrderingModule.cs",
+              "RelativeDocumentMoniker": "Models\\Ordering\\Ordering\\OrderingModule.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Models\\Ordering\\Ordering\\OrderingModule.cs",
+              "RelativeToolTip": "Models\\Ordering\\Ordering\\OrderingModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T18:07:02.025Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "API",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Bootstrapper\\API\\API.csproj",
+              "RelativeDocumentMoniker": "Bootstrapper\\API\\API.csproj",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Bootstrapper\\API\\API.csproj",
+              "RelativeToolTip": "Bootstrapper\\API\\API.csproj",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-16T16:41:14.046Z",
+              "OwnerCaption": "API"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ProductConfigurations.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Data\\Configurations\\ProductConfigurations.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Data\\Configurations\\ProductConfigurations.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Data\\Configurations\\ProductConfigurations.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Data\\Configurations\\ProductConfigurations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T08:32:11.311Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CatalogDbContextModelSnapshot.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Data\\Migrations\\CatalogDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Data\\Migrations\\CatalogDbContextModelSnapshot.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Data\\Migrations\\CatalogDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Data\\Migrations\\CatalogDbContextModelSnapshot.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T11:08:32.241Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-12-17T06:51:24.889Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "docker-compose.override.yml",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\docker-compose.override.yml",
+              "RelativeDocumentMoniker": "docker-compose.override.yml",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\docker-compose.override.yml",
+              "RelativeToolTip": "docker-compose.override.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-12-17T06:51:59.697Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AuditableEntityInterceptor.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\Data\\Interceptors\\AuditableEntityInterceptor.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\Data\\Interceptors\\AuditableEntityInterceptor.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\Data\\Interceptors\\AuditableEntityInterceptor.cs",
+              "RelativeToolTip": "Shared\\Shared\\Data\\Interceptors\\AuditableEntityInterceptor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T04:08:50.398Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Bootstrapper\\API\\Dockerfile",
+              "RelativeDocumentMoniker": "Bootstrapper\\API\\Dockerfile",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Bootstrapper\\API\\Dockerfile",
+              "RelativeToolTip": "Bootstrapper\\API\\Dockerfile",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwCEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-17T06:46:28.28Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ProductPriceChangeEvent.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Events\\ProductPriceChangeEvent.cs",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Products\\Events\\ProductPriceChangeEvent.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Products\\Events\\ProductPriceChangeEvent.cs",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Products\\Events\\ProductPriceChangeEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T04:37:21.825Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IAggregreate.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\DDD\\IAggregreate.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\DDD\\IAggregreate.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\DDD\\IAggregreate.cs",
+              "RelativeToolTip": "Shared\\Shared\\DDD\\IAggregreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T03:52:46.58Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IDomainEvent.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\DDD\\IDomainEvent.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\DDD\\IDomainEvent.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\DDD\\IDomainEvent.cs",
+              "RelativeToolTip": "Shared\\Shared\\DDD\\IDomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T03:38:07.184Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\DDD\\Entity.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\DDD\\Entity.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\DDD\\Entity.cs",
+              "RelativeToolTip": "Shared\\Shared\\DDD\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T03:33:49.744Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IEntity.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\DDD\\IEntity.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\DDD\\IEntity.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Shared\\Shared\\DDD\\IEntity.cs",
+              "RelativeToolTip": "Shared\\Shared\\DDD\\IEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T03:28:35.938Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "GlobalUsing.cs",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Bootstrapper\\API\\GlobalUsing.cs",
+              "RelativeDocumentMoniker": "Bootstrapper\\API\\GlobalUsing.cs",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Bootstrapper\\API\\GlobalUsing.cs",
+              "RelativeToolTip": "Bootstrapper\\API\\GlobalUsing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T18:17:33.771Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Catalog",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Catalog.csproj",
+              "RelativeDocumentMoniker": "Modules\\Catelog\\Catalog\\Catalog.csproj",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Modules\\Catelog\\Catalog\\Catalog.csproj",
+              "RelativeToolTip": "Modules\\Catelog\\Catalog\\Catalog.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-16T16:30:18.595Z",
+              "OwnerCaption": "Catalog"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Basket",
+              "DocumentMoniker": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Models\\Basket\\Basket\\Basket.csproj",
+              "RelativeDocumentMoniker": "Models\\Basket\\Basket\\Basket.csproj",
+              "ToolTip": "E:\\Learn\\dotnet\\eshop-moduler-monoliths\\Models\\Basket\\Basket\\Basket.csproj",
+              "RelativeToolTip": "Models\\Basket\\Basket\\Basket.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-16T16:29:53.704Z",
+              "OwnerCaption": "Basket"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

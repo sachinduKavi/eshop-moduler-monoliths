@@ -1,0 +1,15 @@
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\bin\Debug\net11.0\Catalog.deps.json
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\bin\Debug\net11.0\Catalog.dll
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\bin\Debug\net11.0\Catalog.pdb
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\bin\Debug\net11.0\Shared.dll
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\bin\Debug\net11.0\Shared.pdb
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.0\Catalog.csproj.AssemblyReference.cache
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.0\Catalog.GeneratedMSBuildEditorConfig.editorconfig
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.0\Catalog.AssemblyInfoInputs.cache
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.0\Catalog.AssemblyInfo.cs
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.0\Catalog.csproj.CoreCompileInputs.cache
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.0\Catalog.csproj.Up2Date
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.0\Catalog.dll
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.0\refint\Catalog.dll
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.0\Catalog.pdb
+E:\Learn\dotnet\eshop-moduler-monoliths\Modules\Catelog\Catalog\obj\Debug\net11.0\ref\Catalog.dll

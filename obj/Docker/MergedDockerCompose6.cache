@@ -1,0 +1,28 @@
+name: dockercompose709118531982685942
+services:
+  eshopdb:
+    container_name: eshopdb_container
+    environment:
+      POSTGRES_DB: eshopdb
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_USER: postgres
+    image: postgres
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 5432
+        published: "5432"
+        protocol: tcp
+    restart: always
+    volumes:
+      - type: volume
+        source: postgres_eshopdb
+        target: /var/lib/postgresql
+        volume: {}
+networks:
+  default:
+    name: dockercompose709118531982685942_default
+volumes:
+  postgres_eshopdb:
+    name: dockercompose709118531982685942_postgres_eshopdb

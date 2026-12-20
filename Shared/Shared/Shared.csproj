@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>de17b6d4-a75c-44b8-bd71-e910e0c5a27e</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App"/>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Carter" Version="11.0.0"/>
+    <PackageReference Include="Mapster" Version="10.0.15"/>
+    <PackageReference Include="MediatR" Version="15.0.0"/>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="11.0.0"/>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="11.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="6.0.1"/>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="11.0.0"/>
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.2.0"/>
+  </ItemGroup>
+</Project>
