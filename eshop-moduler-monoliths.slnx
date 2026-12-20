@@ -4,14 +4,12 @@
   </Folder>
   <Folder Name="/modules/" />
   <Folder Name="/modules/Basket/">
-    <Project Path="Models/Basket/Basket/Basket.csproj" />
+    <Project Path="Modules/Basket/Basket/Basket.csproj" />
   </Folder>
   <Folder Name="/modules/Catelog/">
     <Project Path="Modules/Catelog/Catalog/Catalog.csproj" />
   </Folder>
-  <Folder Name="/modules/Ordering/">
-    <Project Path="Models/Ordering/Ordering/Ordering.csproj" />
-  </Folder>
+  <Folder Name="/modules/Ordering/" />
   <Folder Name="/Shared/">
     <Project Path="Shared/Shared/Shared.csproj" />
   </Folder>

@@ -110,3 +110,10 @@ type=Map
    at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
    at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
    at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-12-20 16:14:40 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-12-20 16:15:39 [INF] [START] Handle request=GetProductsQuery - Response=GetProductsQuery { PaginationRequest = PaginationRequest { pageIndex = 0, pageSize = 10 } }
+2026-12-20 16:15:40 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2026-12-20 16:15:40 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2026-12-20 16:15:40 [INF] [PERFORMANCE] Handled GetProductsQuery in 0.7529888 seconds
+2026-12-20 16:15:40 [INF] [END] Handle request=GetProductsQuery - Response=GetProductResult { Products = Shared.Pagination.PaginationResult`1[Catalog.Products.Dtos.ProductDto] }
+2026-12-20 16:15:40 [INF] HTTP GET /products responded 200 in 819.5986 ms
