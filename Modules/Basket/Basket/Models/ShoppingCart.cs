@@ -1,7 +1,3 @@
-using System;
-using System.Runtime.Serialization;
-using Shared.DDD;
-
 namespace Basket.Models;
 
 public class ShoppingCart: Aggregrate<Guid>
