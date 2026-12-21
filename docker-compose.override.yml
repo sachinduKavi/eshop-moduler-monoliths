@@ -7,6 +7,12 @@ services:
       POSTGRES_DB: eshopdb
     restart: always
     ports:
-      - "5432:5432"
-    volumes: 
+      - '5432:5432'
+    volumes:
       - postgres_eshopdb:/var/lib/postgresql
+
+  distributedcache:
+    container_name: distributedcache
+    restart: always
+    ports:
+      - '6379:6379'

@@ -12,6 +12,11 @@ var basketAssembly = typeof(BasketModule).Assembly;
 
 builder.Services.AddMediatRWithAssemblies(catalogAssembly, basketAssembly);
 
+builder.Services.AddStackExchangeRedisCache(opt =>
+{
+    opt.Configuration = builder.Configuration.GetConnectionString("Redis"); 
+});
+
 builder.Services.AddCarterWithAssemblies(
     typeof(CatalogModule).Assembly,
     typeof(BasketModule).Assembly,
