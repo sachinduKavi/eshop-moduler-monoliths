@@ -7,17 +7,17 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Host.UseSerilog((context, configuration) =>
     configuration.ReadFrom.Configuration(context.Configuration));
 
+var catalogAssembly = typeof(CatalogModule).Assembly;
+var basketAssembly = typeof(BasketModule).Assembly;
+
+builder.Services.AddMediatRWithAssemblies(catalogAssembly, basketAssembly);
+
 builder.Services.AddCarterWithAssemblies(
     typeof(CatalogModule).Assembly,
     typeof(BasketModule).Assembly,
     typeof(OrderingModule).Assembly);
 
 builder.Services
-    .AddMediatR(cfg => cfg.RegisterServicesFromAssemblies(
-        typeof(Program).Assembly,
-        typeof(Catalog.CatalogModule).Assembly,
-        typeof(Basket.BasketModule).Assembly,
-        typeof(Ordering.OrderingModule).Assembly))
     .AddCatalogModule(builder.Configuration)
     .AddBasketModule(builder.Configuration)
     .AddOrderingModule(builder.Configuration);
