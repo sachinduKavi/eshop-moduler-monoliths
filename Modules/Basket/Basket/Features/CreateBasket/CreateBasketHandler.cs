@@ -1,4 +1,5 @@
 using Basket.Data;
+using Basket.Data.Repository;
 using Basket.Dtos;
 using Basket.Models;
 using FluentValidation;
@@ -18,7 +19,7 @@ public class CreateBasketCommandValidator: AbstractValidator<CreateBasketCommand
     }
 }
 
-public class CreateBasketHandler(BasketDbContext dbContext) : ICommandHandler<CreateBasketCommand, CreateBasketResult>
+public class CreateBasketHandler(IBasketRepository repository) : ICommandHandler<CreateBasketCommand, CreateBasketResult>
 {
   public async Task<CreateBasketResult> Handle(CreateBasketCommand command, CancellationToken cancellationToken)
   {
@@ -27,8 +28,7 @@ public class CreateBasketHandler(BasketDbContext dbContext) : ICommandHandler<Cr
     // Return the results
     var shoppingCart = CreateNewBasket(command.ShoppingCart);
 
-    dbContext.ShoppingCarts.Add(shoppingCart);
-    await dbContext.SaveChangesAsync();
+    await repository.CreateBasket(shoppingCart, cancellationToken);
 
     return new CreateBasketResult(shoppingCart.Id);
   }

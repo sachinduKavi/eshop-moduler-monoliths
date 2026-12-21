@@ -6,6 +6,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 using Npgsql.EntityFrameworkCore.PostgreSQL;
 using Shared.Data;
+using Basket.Data.Repository;
 
 namespace Basket;
 
@@ -14,6 +15,8 @@ public static class BasketModule
 {
     public static IServiceCollection AddBasketModule(this IServiceCollection services, IConfiguration cofigurations) 
     {
+        services.AddScoped<IBasketRepository, BasketRepository>();
+
         var connectionString = cofigurations.GetConnectionString("DefaultConnection");
         services.AddDbContext<BasketDbContext>((sp, options) => {
             options.AddInterceptors(sp.GetServices<ISaveChangesInterceptor>());
