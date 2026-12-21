@@ -37,7 +37,7 @@ public class BasketRepository(BasketDbContext context) : IBasketRepository
          ?? throw new InvalidOperationException($"Shopping cart for user '{username}' not found.");
   }
 
-  public async Task<int> SaveChangesAsync(CancellationToken cancellationToken = default)
+  public async Task<int> SaveChangesAsync(string? username = null, CancellationToken cancellationToken = default)
   {
     return await context.SaveChangesAsync(cancellationToken);
   }

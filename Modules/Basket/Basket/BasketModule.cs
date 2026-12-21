@@ -16,6 +16,7 @@ public static class BasketModule
     public static IServiceCollection AddBasketModule(this IServiceCollection services, IConfiguration cofigurations) 
     {
         services.AddScoped<IBasketRepository, BasketRepository>();
+        services.Decorate<IBasketRepository, CachedBaskedRepository>();
 
         var connectionString = cofigurations.GetConnectionString("DefaultConnection");
         services.AddDbContext<BasketDbContext>((sp, options) => {
