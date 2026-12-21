@@ -6,7 +6,7 @@ using Shared.CQRS;
 
 namespace Basket.Features.CreateBasket;
 
-public record CreateBasketCommand(ShoppingCartDto ShoppingCart) : ICommand<CreateBasketResult>;
+public record CreateBasketCommand(string username, ShoppingCartDto ShoppingCart) : ICommand<CreateBasketResult>;
 
 public record CreateBasketResult(Guid BasketId);
 
